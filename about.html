@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>دربارهٔ ما | اتم کد</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Vazirmatn:wght@400;500;700;900&display=swap" rel="stylesheet" />
+<link rel="preload" href="./assets/fonts/Vazir.ttf" as="font" type="font/ttf" crossorigin />
+<link rel="stylesheet" href="./assets/styles.css?v=16" />
+<link rel="stylesheet" href="./assets/design.css?v=16" />
+</head>
+<body>
+
+<div class="loader" id="loader" role="status" aria-label="در حال آماده‌سازی">
+  <div class="loader-panels"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="loader-core">
+    <div class="loader-art">
+      <div class="ring"></div>
+      <div class="ring r2"></div>
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <path class="p1" d="M60 14 L74 46 L108 50 L82 72 L90 106 L60 88 L30 106 L38 72 L12 50 L46 46 Z" />
+        <circle class="p2" cx="60" cy="60" r="16" />
+        <path class="p3" d="M60 30 Q78 60 60 90 Q42 60 60 30" />
+      </svg>
+    </div>
+    <div class="loader-num"><b>0</b><small>٪</small></div>
+    <div class="loader-label">در حال روشن کردن چراغ‌ها…</div>
+    <div class="loader-bar"><i></i></div>
+  </div>
+  <div class="intro">
+    <div class="intro-bg" aria-hidden="true"></div>
+    <div class="intro-sweep" aria-hidden="true"></div>
+    <div class="intro-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="intro-core" aria-hidden="true">
+      <span class="intro-ring r1"></span>
+      <span class="intro-ring r2"></span>
+      <span class="intro-orbit o1"><span class="intro-orbit-rot"><i></i></span></span>
+      <span class="intro-orbit o2"><span class="intro-orbit-rot"><i></i></span></span>
+      <span class="intro-orbit o3"><span class="intro-orbit-rot"><i></i></span></span>
+      <span class="intro-nucleus"></span>
+      <span class="intro-shock s1"></span>
+      <span class="intro-shock s2"></span>
+      <span class="intro-shock s3"></span>
+    </div>
+    <div class="intro-text">
+      <h1 class="intro-title" data-text="اتم کد">اتم کد</h1>
+      <p class="intro-sub">مسابقات برنامه‌نویسی دانش‌آموزی</p>
+    </div>
+    <div class="intro-status">
+      <div class="intro-terminal" aria-hidden="true">
+        <div class="intro-terminal-bar"><i></i><i></i><i></i></div>
+        <code class="intro-code" dir="ltr"><span id="introType"></span><b class="intro-cursor">▊</b></code>
+      </div>
+      <div class="intro-line" id="introLine">در حال وصل کردن سیم‌ها…</div>
+      <div class="intro-progress" aria-hidden="true"><i></i></div>
+      <div class="intro-seconds" aria-hidden="true"><b id="introSeconds">۰</b><small>ثانیه</small></div>
+      <button type="button" class="intro-retry" hidden>🔄 بارگذاری دوباره</button>
+    </div>
+    <span class="intro-flash" aria-hidden="true"></span>
+  </div>
+</div>
+
+<div class="wipe" id="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<div class="site-credit">ساخته شده با عشق توسط <b>بهراد</b> <span class="credit-heart">&#10084;</span> <b>سعید</b></div>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f2f6fa" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="2.6" fill="#00c9d8" stroke="none"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.6"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.6" transform="rotate(60 12 12)"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.6" transform="rotate(120 12 12)"/>
+        </svg>
+      </span>
+      <span class="brand-txt"><b>اتم کد</b><span>انجمن برنامه‌نویسی انرژی اتمی</span></span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">خانه</a>
+      <a href="contests.html">مسابقات</a>
+      <a href="ranking.html">رتبه‌بندی</a>
+      <a href="tutorials.html">آموزش‌ها</a>
+      <a href="about.html">دربارهٔ ما</a>
+      <a href="contact.html">ارتباط</a>
+    </nav>
+    <div class="topbar-cta">
+      <a class="btn btn-sm keep" href="index.html">📋 پاسخ‌های من</a>
+      <a class="btn btn-sm" href="index.html">ثبت‌نام</a>
+      <a class="btn btn-ink btn-sm" href="admin.html">پنل مدیریت</a>
+      <button class="burger" id="burger" aria-label="منو" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-menu" id="navDrawer">
+  <a href="index.html">خانه</a>
+  <a href="contests.html">مسابقات</a>
+  <a href="ranking.html">رتبه‌بندی</a>
+  <a href="tutorials.html">آموزش‌ها</a>
+  <a href="about.html">دربارهٔ ما</a>
+  <a href="contact.html">ارتباط با ما</a>
+  <a href="admin.html">پنل مدیریت</a>
+  <a href="index.html">👤 ثبت‌نام / حساب کاربری</a>
+  </nav>
+
+<div class="wrap">
+  <div class="crumb"><a href="index.html">خانه</a> / <span>دربارهٔ ما</span></div>
+</div>
+
+<section class="page-head">
+  <div class="wrap">
+    <h1 class="display">دربارهٔ <span class="hl">انجمن</span></h1>
+    <p class="lead" style="margin-top:14px">
+      انجمن برنامه‌نویسی دبیرستان انرژی اتمی بندرعباس؛ جایی برای یادگیری، مسابقه دادن و دیده شدن.
+    </p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <!-- محتوای واقعی انجمن (منتقل‌شده از سایت قبلی) -->
+    <section class="about-section" id="aboutSection">
+      <div class="about-card">
+        <div class="about-main">
+          <p class="about-lead">به دنیای خلاقیت، فناوری و کدنویسی خوش آمدید! 🚀</p>
+          <p>
+            انجمن برنامه‌نویسی انرژی اتمی بندرعباس، مجموعه‌ای دانش‌آموزی با هدف
+            گسترش فرهنگ برنامه‌نویسی، تقویت مهارت‌های فنی و پرورش استعدادهای
+            علاقه‌مند به فناوری است.
+          </p>
+          <p>
+            ما باور داریم که برنامه‌نویسی فقط نوشتن چند خط کد نیست؛ بلکه راهی برای
+            تبدیل ایده‌ها به واقعیت و ساختن آینده‌ای هوشمندتر است.
+          </p>
+
+          <h3 class="about-subtitle">💻 زمینه‌های فعالیت انجمن</h3>
+          <ul class="about-list">
+            <li>آموزش زبان‌های برنامه‌نویسی مانند Python، HTML، CSS و JavaScript</li>
+            <li>طراحی و توسعه وب‌سایت</li>
+            <li>برگزاری مسابقات برنامه‌نویسی و چالش‌های کدنویسی</li>
+            <li>آموزش الگوریتم و تقویت تفکر منطقی</li>
+            <li>آشنایی با هوش مصنوعی و فناوری‌های نوین</li>
+            <li>اجرای پروژه‌های عملی و گروهی</li>
+            <li>شناسایی و حمایت از استعدادهای برنامه‌نویسی</li>
+          </ul>
+
+          <div class="about-goal">
+            <span>🎯</span>
+            <div>
+              <h3>هدف ما</h3>
+              <p>
+                ساختن نسلی خلاق، توانمند و آینده‌ساز که به‌جای استفادهٔ صرف از
+                فناوری، توانایی ساختن و توسعهٔ آن را داشته باشد.
+              </p>
+            </div>
+          </div>
+
+          <p class="about-slogan">اینجا ایده‌ها به کد تبدیل می‌شوند و آیندها آینده را می‌سازند!</p>
+        </div>
+
+        <aside class="about-side">
+          <div class="about-panel">
+            <h3>👨‍🏫 راهنمای انجمن</h3>
+            <p>
+              با سپاس و قدردانی از آقای آرمان‌پور، راهنمای انجمن، که با
+              راهنمایی‌ها و حمایت‌های ارزشمند خود مسیر یادگیری و پیشرفت را برای
+              اعضای انجمن هموار می‌کنند.
+            </p>
+            <p>
+              همچنین از آقای دهقانیان، مدیر محترم مدرسه انرژی اتمی بندرعباس، و مخصوصا استاد حاجبی، دبیر پژوهش به پاس
+              حمایت و فراهم‌کردن فرصت فعالیت‌های علمی و آموزشی برای دانش‌آموزان
+              صمیمانه تشکر می‌کنیم.
+            </p>
+          </div>
+
+          <div class="about-panel">
+            <h3>👥 اعضای اصلی انجمن</h3>
+            <ul class="about-members">
+              <li><span>س</span> سعید اعرابیان</li>
+              <li><span>ب</span> بهراد طالبی</li>
+              <li><span>ا</span> امیرحسین جلیلیان</li>
+            </ul>
+          </div>
+
+          <div class="about-panel about-contact">
+            <h3>🌐 راه‌های ارتباطی</h3>
+            <p>آیدی انجمن: <a href="https://ble.ir/codeatomi" target="_blank" rel="noopener">@codeatomi</a></p>
+            <p>
+              کانال انجمن در پیام‌رسان بله:
+              <a href="https://ble.ir/codeatomi" target="_blank" rel="noopener">مشاهدهٔ کانال انجمن</a>
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="cta rv" style="margin-top:44px">
+      <h2 class="h2">به جمع ما بپیوند</h2>
+      <p>ثبت‌نام رایگان است و فقط یک دقیقه طول می‌کشد؛ بعد از آن می‌توانی در مسابقات شرکت کنی.</p>
+      <div class="cta-actions">
+        <a class="btn btn-lime" href="contests.html">شروع مسابقه</a>
+        <a class="btn" href="contact.html">ارتباط با ما</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-bottom" style="border-top:0">
+      <span>© ۱۴۰۵ انجمن برنامه‌نویسی انرژی اتمی بندرعباس</span>
+      <span class="mono">ABOUT / ATOMIC</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="./assets/ui.js?v=16"></script>
+</body>
+</html>
