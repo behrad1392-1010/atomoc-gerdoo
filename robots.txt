@@ -1,0 +1,5 @@
+# اتم کد — انجمن برنامه‌نویسی انرژی اتمی بندرعباس
+User-agent: *
+Allow: /
+
+Sitemap: https://atomic-code.gerdoo.app/sitemap.xml

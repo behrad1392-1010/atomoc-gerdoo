@@ -19,6 +19,8 @@ COPY contact.html ./contact.html
 COPY admin.html ./admin.html
 COPY tutorials.html ./tutorials.html
 COPY assets ./assets
+COPY robots.txt ./robots.txt
+COPY sitemap.xml ./sitemap.xml
 
 EXPOSE 4000
 

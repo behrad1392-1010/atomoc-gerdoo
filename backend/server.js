@@ -74,6 +74,10 @@ for (const page of SITE_PAGES) {
 app.get("/", (req, res) => res.sendFile(path.join(__dirname, "..", "index.html")));
 app.use("/assets", express.static(path.join(__dirname, "..", "assets")));
 
+// فایل‌های سئو (برای موتورهای جستجو)
+app.get("/robots.txt", (req, res) => res.sendFile(path.join(__dirname, "..", "robots.txt")));
+app.get("/sitemap.xml", (req, res) => res.sendFile(path.join(__dirname, "..", "sitemap.xml")));
+
 app.use((err, req, res, next) => {
   if (err.type === "entity.parse.failed") {
     return res.status(400).json({ error: "داده ارسالشده معتبر نیست" });
